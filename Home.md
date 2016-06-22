@@ -27,7 +27,7 @@ series of related fetches, the Service class will likely be useful.
 | ---------------- | ----------- |
 | GTMSessionFetcher.h/m | required |
 | GTMSessionFetcherLogging.h/m | http logging (often helpful) |
-| GTMSessionFetcherService.h/m, GTMSessionFetchHistory.h/m | history across fetches |
+| GTMSessionFetcherService.h/m | coordination across fetches, better performance |
 | GTMMIMEDocument.h/m, GTMGatherInputStream.h/m | multipart MIME uploads |
 | GTMSessionUploadFetcher.h/m | [resumable-uploads](https://developers.google.com/gdata/docs/resumable_upload) |
 
